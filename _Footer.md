@@ -1,0 +1,1 @@
+PageRecast is free and open source under the [MIT licence](https://github.com/Shades-Media-Group/PageRecast/blob/main/LICENSE). Built by Cristian Brinza | [Shades Media Group](https://shades.md). Edits go through the [`docs` folder](https://github.com/Shades-Media-Group/PageRecast/tree/main/docs).
